@@ -1,0 +1,12 @@
+{
+    "name": "hello-world",
+    "version": "1.0.0",
+    "description": "A simple hello world package",
+    "main": "main.js",
+    "devDependencies": {
+        "electron": "^39.1.2"
+    },
+    "scripts":{
+        "start": "electron ."
+    }
+}

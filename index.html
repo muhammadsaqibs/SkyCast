@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Electron App</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 100px;
+      background-color: #121212;
+      color: #00ffcc;
+    }
+    h1 {
+      font-size: 40px;
+    }
+    p {
+      font-size: 18px;
+      color: #bbb;
+    }
+    button {
+      background-color: #00ffcc;
+      color: black;
+      border: none;
+      padding: 10px 20px;
+      font-size: 16px;
+      cursor: pointer;
+      border-radius: 5px;
+      margin-top: 20px;
+    }
+    button:hover {
+      background-color: #00bfa5;
+    }
+  </style>
+</head>
+<body>
+  <h1>Welcome to My Electron App 🚀</h1>
+  <p>Yahan tumhara HTML content Electron window ke andar load ho gaya hai!</p>
+  <button onclick="showMessage()">Click Me</button>
+
+  <script>
+    function showMessage() {
+      alert('Electron se Hello 👋');
+    }
+  </script>
+</body>
+</html>
